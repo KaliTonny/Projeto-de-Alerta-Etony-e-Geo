@@ -1,2 +1,2 @@
 # Projeto-de-Alerta-Etony-e-Geo
-Trabalho SENAI arruíno Projeto de Alerta
+Trabalho SENAI arduíno Projeto de Alerta
